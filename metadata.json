@@ -1,0 +1,6 @@
+{
+  "name": "FORMULAPRO",
+  "description": "Plateforme professionnelle B2B de formulations agroalimentaires, guides techniques industriels, outils de calcul et ressources pour l'industrie de demain.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
