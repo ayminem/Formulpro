@@ -102,10 +102,17 @@ export const LandingPageView: React.FC<LandingPageViewProps> = ({
       />
 
       {/* 6. Guides & Manufacturing Processes ("Passez de l'idée au procédé") */}
+<<<<<<< HEAD
       {/* <LandingGuides
         guides={guides}
         onEnterApp={handleEnterApp}
       /> */}
+=======
+      <LandingGuides
+        guides={guides}
+        onEnterApp={handleEnterApp}
+      />
+>>>>>>> e1ac84e5132e45d99b53d17bdd16018240f21f03
 
       {/* 7. Tools & Calculators Showcase with Interactive Mini Batch Calculator */}
       <LandingToolsCalculator
